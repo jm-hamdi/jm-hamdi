@@ -1,6 +1,6 @@
 # Hi, I'm Jaouad Mhamdi
 
-<img src="./profile-img.png" alt="Cartoon of a developer with glasses behind a laptop" align="right" width="25%"/>
+<img src="./jaouad-avatar.png" alt="Cartoon avatar of Jaouad Mhamdi in a navy suit, working on a laptop" align="right" width="25%"/>
 
 I'm a Moroccan software engineer in Lyon. I build AI agents, n8n automations and full-stack apps for teams who are tired of copying, sorting and checking things by hand.
 
