@@ -1,6 +1,6 @@
 # Hi, I'm Jaouad Mhamdi
 
-<img src="https://github.com/mohamedabusrea/mohamedabusrea/blob/master/profile-img.png" alt="Cartoon of a developer with glasses behind a laptop" align="right" width="25%"/>
+<img src="./profile-img.png" alt="Cartoon of a developer with glasses behind a laptop" align="right" width="25%"/>
 
 I'm a Moroccan software engineer in Lyon. I build AI agents, n8n automations and full-stack apps for teams who are tired of copying, sorting and checking things by hand.
 
